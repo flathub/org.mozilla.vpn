@@ -1,4 +1,7 @@
 <releases>
+  <release version="2.41.0" date="2026-12-03">
+    <url type="details">https://github.com/mozilla-mobile/mozilla-vpn-client/releases/v2.41.0</url>
+  </release>
   <release version="2.40.0" date="2026-10-19">
     <url type="details">https://github.com/mozilla-mobile/mozilla-vpn-client/releases/v2.40.0</url>
   </release>
